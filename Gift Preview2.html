@@ -380,5 +380,14 @@
       }, { once: true });
     })();
   </script>
+
+  <script>
+    (() => {
+      const navType = performance.getEntriesByType('navigation')[0]?.type;
+      if (navType === 'reload') {
+        window.location.replace('./Gift Preview.html');
+      }
+    })();
+  </script>
 </body>
 </html>
